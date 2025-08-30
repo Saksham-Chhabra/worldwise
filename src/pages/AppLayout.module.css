@@ -5,10 +5,3 @@
   display: flex;
   position: relative;
 }
-
-@media (width < 900px) {
-  .app {
-    display: flex;
-    flex-direction: column-reverse;
-  }
-}
